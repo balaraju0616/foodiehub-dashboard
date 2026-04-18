@@ -1,0 +1,106 @@
+# FoodieHub Admin Dashboard
+
+## Project Overview
+
+In this task, I changed a dashboard template into my own FoodieHub admin dashboard.
+
+I did not build from scratch. I took an existing template and modified it based on food delivery system.
+
+---
+
+## What I Did
+
+* I used Mazer dashboard template
+* I changed the UI into food delivery related dashboard
+* I removed unnecessary sections like messages and profile
+* I added useful sections like orders, reviews, restaurants
+* I connected everything with JSON data
+* I made the dashboard dynamic using JavaScript
+
+---
+
+## Features
+
+### Dashboard Cards
+
+Shows:
+
+* Orders
+* Revenue
+* Menu Items
+* Customers
+
+All values are coming from JSON file.
+
+---
+
+### Orders Overview
+
+* Shows orders based on areas like Amberpet, Tarnaka
+* I removed country names and added local names
+
+---
+
+### Food Categories Chart
+
+* Shows orders based on items like Pizza, Burger, Biryani
+* Data is coming from JSON
+
+---
+
+### Customer Reviews
+
+* Shows customer name and comments
+* Fully dynamic
+
+---
+
+### Recent Orders
+
+* Shows latest orders
+* Simple design without images
+
+---
+
+### Top Selling Items
+
+* Pie chart showing most ordered items
+
+---
+
+### Popular Restaurants
+
+* Shows restaurant name and rating
+* Data is coming from JSON
+
+---
+
+## Technologies Used
+
+* HTML
+* CSS (Bootstrap)
+* JavaScript
+* JSON
+* ApexCharts
+
+---
+
+## How to Run
+
+* Open project in VS Code
+* Run index.html using Live Server
+
+---
+
+## What I Learned
+
+* How to work on existing project
+* How to change UI based on requirement
+* How to use JSON data
+* How to make UI dynamic using JavaScript
+
+---
+
+## Conclusion
+
+This project helped me understand how real dashboards work and how to connect UI with data.

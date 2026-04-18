@@ -1,0 +1,77 @@
+{
+  "orders": 120,
+  "revenue": 25000,
+  "menuItems": 80,
+  "customers": 70,
+
+  "categories": ["Pizza", "Burger", "Biryani", "Drinks"],
+  "ordersData": [120, 90, 150, 70],
+
+  "overview": [
+    { "name": "Amberpet", "data": [300, 500, 400, 600] },
+    { "name": "Tarnaka", "data": [200, 300, 250, 400] },
+    { "name": "Shivam", "data": [150, 200, 300, 350] }
+  ],
+
+  "reviews": [
+    {
+      "name": "Balu",
+      "comment": "Food was very tasty",
+      "image": "./assets/compiled/jpg/5.jpg"
+    },
+    {
+      "name": "Raju",
+      "comment": "Loved the pizza",
+      "image": "./assets/compiled/jpg/2.jpg"
+    },
+    {
+      "name": "Naveen",
+      "comment": "Food was very tasty",
+      "image": "./assets/compiled/jpg/1.jpg"
+    },
+    {
+      "name": "Srinath",
+      "comment": "Loved the pizza",
+      "image": "./assets/compiled/jpg/4.jpg"
+    },
+    {
+      "name": "Loki",
+      "comment": "Food was very tasty",
+      "image": "./assets/compiled/jpg/3.jpg"
+    }
+  ],
+
+  "recentOrders": [
+  {
+    "name": "Pizza Order",
+    "status": "Delivered",
+    "image": "./assets/compiled/jpg/pizza.jpg"
+  },
+  {
+    "name": "Burger Order",
+    "status": "Preparing",
+    "image": "./assets/compiled/jpg/burger.jpg"
+  },
+  {
+    "name": "Pasta Order",
+    "status": "Pending",
+    "image": "./assets/compiled/jpg/pasta.jpg"
+  }
+],
+"topItems": [
+  { "name": "Pizza", "orders": 120 },
+  { "name": "Burger", "orders": 90 },
+  { "name": "Biryani", "orders": 150 },
+  { "name": "Drinks", "orders": 70 }
+],
+"restaurants": [
+  { "name": "Paradise Biryani", "rating": 4.5 },
+  { "name": "Dominos Pizza", "rating": 4.4 },
+  { "name": "KFC", "rating": 4.5 },
+  { "name": "Mehfil", "rating": 4.4 },
+  { "name": "Deccan palm", "rating": 4.2 },
+  { "name": "Bawarchi", "rating": 4.5 },
+  { "name": "Tasty Bites", "rating": 4.1},
+  { "name": "4 Chillies", "rating": 4.5 }
+]
+}
